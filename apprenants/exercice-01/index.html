@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liste de courses</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Liste de courses</h1>
+
+      <form id="item-form">
+        <label for="item-name">Article</label>
+        <input id="item-name" placeholder="Pain, lait, pommes…" />
+        <button type="submit">Ajouter</button>
+      </form>
+      <p id="error" class="error"></p>
+
+      <ul id="item-list"></ul>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
